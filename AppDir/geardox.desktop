@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Geardox
+Comment="PC emulator"
+Exec=geardox
+Icon=image
+StartupWMClass=geardox
+Categories=Game;Emulator
+Terminal=false
